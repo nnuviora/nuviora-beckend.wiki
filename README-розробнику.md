@@ -1,1 +1,1 @@
-[ReadMe](https://github.com/nnuviora/nuviora-beckend/wiki/readmer)
+[ReadMe](https://github.com/nnuviora/nuviora-beckend/wiki/readme)
