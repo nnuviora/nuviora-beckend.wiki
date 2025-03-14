@@ -8,36 +8,42 @@
 
 ## 📌 Покрокова інструкція:
     
-1. Створення особистої гілки від dev: 
+1. Створення особистої гілки від dev:
+ 
 git checkout dev
-git pull # git pull = git fetch + git merge. 
-Рекомендується використовувати git pull --rebase для зручнішого злиття змін. origin dev # Синхронізація з віддаленим dev
+git pull 
+Рекомендується використовувати git pull для зручнішого злиття змін origin dev 
+
 git checkout -b feature/ім'я-фічі
     
 2. Надсилання особистої гілки на GitHub: 
    git push -u origin feature/ім'я-фічі
 
-3. Робота з гілкою на іншому ПК:
-       Клонування репозиторію (git clone автоматично створює локальну копію всіх гілок, але за замовчуванням активною є main) (якщо ще не склоновано):
-git clone [git@github.com](mailto:git@github.com):ТВІЙ_ЛОГІН/ІМ'Я_РЕПОЗИТОРІЮ.git
+3. Робота з гілкою 
+       
 Переключення на свою гілку:
 git checkout feature/ім'я-фічі
-git pull # git pull = git fetch + git merge. Рекомендується використовувати git pull --rebase для зручнішого злиття змін.
+
     ### 4. Синхронізація з dev: 
+
 git checkout feature/ім'я-фічі
-git pull # git pull = git fetch + git merge. Рекомендується використовувати git pull --rebase для зручнішого злиття змін. origin dev
+git pull 
+
     ### 5. Надсилання змін на GitHub: 
-git status # Перевірка змін перед додаванням. git add .
+git status  
+git add .
 git commit -m "Опис змін"
 git push
+
     ### 6. Об'єднання з dev:
        Створити Pull Request (PR) на GitHub.
        Переконатися, що PR спрямований з feature/ім'я-фічі в dev.
        Переглянути зміни та об'єднати через GitHub.
+
     ### 7. Злиття dev з main:
 git checkout main
-git pull # git pull = git fetch + git merge. Рекомендується використовувати git pull --rebase для зручнішого злиття змін.
-git merge --no-ff dev # Збереження історії злиття.
+git pull # git pull = git fetch + git merge
+git merge --no-ff dev 
 git push
 
 
