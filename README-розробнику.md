@@ -16,31 +16,35 @@ git pull
 
 git checkout -b feature/ім'я-фічі
     
-2. Надсилання особистої гілки на GitHub: 
-   git push -u origin feature/ім'я-фічі
+2. Надсилання особистої гілки на GitHub
+
+git push -u origin feature/ім'я-фічі
 
 3. Робота з гілкою 
        
 Переключення на свою гілку:
 git checkout feature/ім'я-фічі
 
-    ### 4. Синхронізація з dev: 
+4. Синхронізація з dev: 
 
 git checkout feature/ім'я-фічі
 git pull 
 
-    ### 5. Надсилання змін на GitHub: 
+5. Надсилання змін на GitHub: 
+
 git status  
 git add .
 git commit -m "Опис змін"
 git push
 
-    ### 6. Об'єднання з dev:
-       Створити Pull Request (PR) на GitHub.
-       Переконатися, що PR спрямований з feature/ім'я-фічі в dev.
-       Переглянути зміни та об'єднати через GitHub.
+6. Об'єднання з dev:
 
-    ### 7. Злиття dev з main:
+Створити Pull Request (PR) на GitHub.
+Переконатися, що PR спрямований з feature/ім'я-фічі в dev.
+Переглянути зміни та об'єднати через GitHub.
+
+7. Злиття dev з main:
+
 git checkout main
 git pull # git pull = git fetch + git merge
 git merge --no-ff dev 
