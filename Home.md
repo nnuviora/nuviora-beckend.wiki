@@ -1,17 +1,12 @@
-# Welcome to the nuviora-beckend wiki!
+# Nuviora Backend
 
-Як працювати з проектом:
+This project is an API developed using **FastAPI**. It utilizes Docker for containerization, PostgreSQL for data storage, and Redis for caching and task queues. The project supports file processing using background tasks and provides a scalable architecture for handling various services.
 
-Cтворити віртуальне середовище Windows:
-python -m venv .venv
-
-.venv\Scripts\activate
-
-Заходимо в папку з проектом і запускаємо
-pip install -r .\requirements.txt
-
-і можна запускати сервер
-
-fastapi dev main.py
-
-.env.example - шаблон для підключення до локальної бази даних.
+## Technology Stack
+- **FastAPI** — A fast web framework for building APIs.
+- **PostgreSQL** — A relational database management system for data storage.
+- **Redis** — A system for caching and task queues.
+- **Docker** — For application containerization.
+- **Docker Compose** — For managing multi-container Docker applications.
+- **Nginx** — A reverse proxy for handling HTTP requests.
+- **SQLAlchemy** — An ORM for working with PostgreSQL.
