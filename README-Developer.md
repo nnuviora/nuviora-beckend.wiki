@@ -29,28 +29,27 @@ git checkout feature/ім'я-фічі
 
 4. Синхронізація з dev: 
 
-git checkout feature/ім'я-фічі
-git pull 
+- git checkout feature/ім'я-фічі
+- git pull origin dev
 
 5. Надсилання змін на GitHub: 
 
-git status  
-git add .
-git commit -m "Опис змін"
-git push
+- git add .
+- git commit -m "Опис змін"
+- git push
 
 6. Об'єднання з dev:
 
-Створити Pull Request (PR) на GitHub.
-Переконатися, що PR спрямований з feature/ім'я-фічі в dev.
-Переглянути зміни та об'єднати через GitHub.
+- створити Pull Request (PR) на GitHub.
+- переконатися, що PR спрямований з feature/ім'я-фічі в dev.
+- переглянути зміни та об'єднати через GitHub.
 
 7. Злиття dev з main:
 
-git checkout main
-git pull # git pull = git fetch + git merge
-git merge --no-ff dev 
-git push
+- git checkout main
+- git pull # git pull = git fetch + git merge
+- git merge --no-ff dev 
+- git push
 
 
 ## 🔍 Поради:
