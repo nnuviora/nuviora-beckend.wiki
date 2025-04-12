@@ -10,9 +10,11 @@
     
 1. Створення особистої гілки від dev:
  
-git checkout dev
-git pull 
-Рекомендується використовувати git pull для зручнішого злиття змін origin dev 
+- git checkout dev
+- git pull
+ 
+Рекомендується для зручнішого злиття змін використовувати: 
+- git pull origin dev 
 
 git checkout -b feature/ім'я-фічі
     
